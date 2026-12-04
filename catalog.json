@@ -1,0 +1,37 @@
+{
+ "id": "w104",
+ "title": "升色紙",
+ "yomi": "ますしきし",
+ "aliases": [],
+ "writer": "伝藤原行成",
+ "writerYomi": "でん ふじわらのゆきなり",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "升色紙 (原本と臨書)",
+   "kind": "",
+   "holder": "",
+   "source": "tomokagami",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1141978_友鏡.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "升色紙",
+   "kind": "",
+   "holder": "",
+   "source": "kana-meiseki",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1144829_%E3%81%8B%E3%81%AA%E5%90%8D%E8%B9%9F%E5%85%A8%E9%9B%86_%E7%AC%AC13.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
